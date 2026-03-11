@@ -1,0 +1,21 @@
+# Data Manipulation & Data Science
+pandas
+numpy
+
+# NLP & ML
+scikit-learn
+spacy
+transformers
+torch
+
+# API & Web Scraping
+requests
+beautifulsoup4
+
+# Dashboard / Database
+sqlalchemy
+psycopg2-binary
+yfinance
+feedparser
+schedule
+pytest
